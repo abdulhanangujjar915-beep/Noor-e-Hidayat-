@@ -1,0 +1,8 @@
+{
+  "name": "Noor-e-Hidayat - Islamic Companion & Quran Portal",
+  "description": "Complete Islamic companion featuring authentic Quran recitations by renowned Qaris, Sahih Hadith collections, Namaz timings with Azan alerts, interactive Qibla finder, daily Islamic knowledge, Zakat calculator, Tasbeeh counter, offline support, and customizable personal folders with soft light themes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
