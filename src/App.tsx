@@ -26,7 +26,6 @@ import { HijriCalendarView } from './components/views/HijriCalendarView';
 import { IslamicQuizView } from './components/views/IslamicQuizView';
 import { IslamicBooksView } from './components/views/IslamicBooksView';
 import { IslamicVideosView } from './components/views/IslamicVideosView';
-import { IslamicChatbot } from './components/IslamicChatbot';
 import { Sparkles } from 'lucide-react';
 import quranBg from './assets/images/quran_bg_1798282579208.jpg';
 import hadithBooksBg from './assets/images/hadith_books_bg_1798282579786.jpg';
@@ -180,9 +179,6 @@ const AppContent: React.FC = () => {
 
       {/* Global Folder Bookmark Modal */}
       <AddToFolderModal />
-
-      {/* Islamic AI Assistant Chatbot */}
-      <IslamicChatbot />
 
       {/* Global Toast Alert */}
       {toastMessage && (
